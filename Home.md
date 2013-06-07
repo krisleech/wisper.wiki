@@ -8,4 +8,4 @@ Please add your own examples.
 
 [[ActiveRecord::Observer]]
 
-[[Object]]
+[[Command Object]]
