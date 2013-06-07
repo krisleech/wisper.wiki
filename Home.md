@@ -4,7 +4,7 @@ Welcome to the wisper wiki!
 
 Please add your own examples.
 
-[[ActiveRecord]]
+[[Rails CRUD with ActiveRecord]]
 
 [[ActiveRecord::Observer]]
 
