@@ -1,4 +1,16 @@
-This shows how to mimick the behaviour of `ActiveRecord::Observer` callbacks.
+This shows how to mimick the behaviour of `ActiveRecord::Observer` callbacks. The observer is a simple PORO.
+
+The observer, `models/bid_observer.rb`:
+
+```ruby
+class BidObserver
+  def after_create(bid)
+    # ...
+  end
+end
+```
+
+The model, `models/bid.rb`:
 
 ```ruby
 class Bid < ActiveRecord::Base
@@ -10,14 +22,12 @@ class Bid < ActiveRecord::Base
     broadcast(:after_create, self)
   end
 end
+```
 
-class BidObserver
-  def after_create(bid)
-    # ...
-  end
-end
+The controller, `controllers/bids_controller.rb`:
 
-class BidsController
+```ruby
+class BidsController < ApplicationController
   def new
     @bid = Bid.new
   end
