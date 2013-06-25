@@ -1,4 +1,4 @@
-Welcome to the wisper wiki!
+Welcome to the Wisper wiki!
 
 [Documentation](http://rubydoc.info/github/krisleech/wisper/master/frames)
 
@@ -11,3 +11,7 @@ Please add your own examples.
 [[ActiveRecord::Observer]]
 
 [[Command Object]]
+
+## Articles
+
+[Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
