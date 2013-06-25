@@ -15,3 +15,5 @@ Please add your own examples.
 ## Articles
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
+
+[Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
