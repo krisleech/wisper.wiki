@@ -19,3 +19,7 @@ Please add your own examples.
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
 
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
+
+## Misc
+
+Wisper will only work with 1.9 +, but there is a [1.8.7 compatible version](https://github.com/aspgems/wisper) if you are in the process of migrating.
