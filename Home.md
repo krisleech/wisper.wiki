@@ -18,6 +18,8 @@ Please add your own examples.
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
 
+[Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
+
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
 
 ## Misc
