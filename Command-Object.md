@@ -9,7 +9,7 @@ class CreateFolders
     @entry = entry
   end
 
-  def exceute
+  def execute
     # ...
     broadcast(:successful, self)
   rescue StandardError => exception
