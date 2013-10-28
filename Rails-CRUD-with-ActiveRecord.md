@@ -68,9 +68,9 @@ module Wisper::Commit
     assign_attributes(_attrs) if _attrs.present?
     if valid?
       save!
-      broadcast(:bid_create_successful, self)
+      broadcast("#{self.class.model_name.parameterize}_create_successful", self)
     else
-      broadcast(:bid_create_failed, self)
+      broadcast("#{self.class.model_name.parameterize}_create_failed", self)
     end
   end
 end
