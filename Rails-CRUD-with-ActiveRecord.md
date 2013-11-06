@@ -78,4 +78,4 @@ end
 ActiveRecord::Base.class_eval { include Wisper::Commit }
 ```
 
-This could proberbly be wrapped up as a gem.
+This could probably be wrapped up as a gem.
