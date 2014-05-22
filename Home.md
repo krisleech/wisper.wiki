@@ -12,6 +12,8 @@ Please add your own examples.
 
 [[Command Object]]
 
+[[Rails Controllers]]
+
 ## Articles
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
