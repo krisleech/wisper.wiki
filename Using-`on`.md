@@ -1,7 +1,7 @@
 ```ruby
-class BidsController < ApplicationController
+class MyController < ApplicationController
   def create
-    @service = MyService.new(service_params)
+    @service = MyService.new(...)
 
     # subscribe...
  
