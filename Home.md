@@ -14,7 +14,7 @@ Welcome to the Wisper wiki!
 
 ## Talks
 
-[[DDD with RubyOnRails]](https://skillsmatter.com/skillscasts/4082-paul-rayner#video)
+[DDD with RubyOnRails](https://skillsmatter.com/skillscasts/4082-paul-rayner#video)
 
 ## Articles
 
