@@ -12,6 +12,10 @@ Welcome to the Wisper wiki!
 
 [[Rails Controllers]]
 
+## Talks
+
+[[DDD with RubyOnRails]](https://skillsmatter.com/skillscasts/4082-paul-rayner#video)
+
 ## Articles
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
