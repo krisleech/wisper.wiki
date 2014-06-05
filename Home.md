@@ -20,7 +20,15 @@ Please add your own examples.
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
 
+[Observing record changes across multiple Rails engines with Wisper](https://coderwall.com/p/_mmfbq)
+
+[Ruby OOP Events and the tell dont ask principle](http://blog.jasonharrelson.com/blog/2014/03/04/ruby-oop-events-and-the-tell-dont-ask-principle/)
+
+[From ActiveRecord to Event Sourcing](http://www.slideshare.net/emadb/wroclove-rb)
+
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
+
+[ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
 
 [Wisper Presentation](http://shelr.tv/records/52ab87a59660805c35000065) ([source](https://github.com/krisleech/wisper-presentation))
 
