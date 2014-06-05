@@ -3,3 +3,5 @@ Different ways of render and redirecting from Rails controllers based on publish
 [[Using `on`]]
 
 [[Subscribing `self`]]
+
+[[Subscribing responders]]
