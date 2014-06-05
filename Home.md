@@ -4,8 +4,6 @@ Welcome to the Wisper wiki!
 
 ## Examples
 
-Please add your own examples.
-
 [[Rails CRUD with ActiveRecord]]
 
 [[ActiveRecord::Observer]]
