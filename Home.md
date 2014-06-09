@@ -14,7 +14,7 @@ Welcome to the Wisper wiki!
 
 ## Talks
 
-[Wisper Gem](https://www.youtube.com/watch?v=q0LtzYTrmMY) by Obie Fernandez
+[Wisper Gem](http://youtu.be/q0LtzYTrmMY?t=4m30s) by Obie Fernandez
 
 [DDD with RubyOnRails](https://skillsmatter.com/skillscasts/4082-paul-rayner#video) By Paul Rayner
 
