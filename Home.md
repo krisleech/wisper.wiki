@@ -14,7 +14,9 @@ Welcome to the Wisper wiki!
 
 ## Talks
 
-[DDD with RubyOnRails](https://skillsmatter.com/skillscasts/4082-paul-rayner#video)
+[Wisper Gem](https://www.youtube.com/watch?v=q0LtzYTrmMY) by Obie Fernandez
+
+[DDD with RubyOnRails](https://skillsmatter.com/skillscasts/4082-paul-rayner#video) By Paul Rayner
 
 ## Articles
 
@@ -32,7 +34,7 @@ Welcome to the Wisper wiki!
 
 [ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
 
-[Wisper Presentation](http://shelr.tv/records/52ab87a59660805c35000065) ([source](https://github.com/krisleech/wisper-presentation))
+[Wisper Presentation](http://shelr.tv/records/52ab87a59660805c35000065)
 
 ## Extensions
 
