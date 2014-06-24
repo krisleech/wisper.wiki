@@ -12,6 +12,8 @@ Welcome to the Wisper wiki!
 
 [[Rails Controllers]]
 
+[[Devise]]
+
 ## Talks
 
 [Wisper Gem](http://youtu.be/q0LtzYTrmMY?t=4m30s) by Obie Fernandez
