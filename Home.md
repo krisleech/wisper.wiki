@@ -42,6 +42,12 @@ Welcome to the Wisper wiki!
 
 Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
 
+## Questions and Issues
+
+Need to ask a question? Please ask on StackOverflow tagging the question with [wisper](http://stackoverflow.com/questions/tagged/wisper).
+
+Found a bug? Please report it on the [issue tracker](https://github.com/krisleech/wisper/issues?state=open).
+
 ## Misc
 
 Wisper will only work with 1.9 +, but there is a [1.8.7 compatible version](https://github.com/aspgems/wisper) if you are in the process of migrating.
