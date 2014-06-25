@@ -14,6 +14,8 @@ Welcome to the Wisper wiki!
 
 [[Devise]]
 
+[[Grape]]
+
 ## Talks
 
 [Wisper Gem](http://youtu.be/q0LtzYTrmMY?t=4m30s) by Obie Fernandez
