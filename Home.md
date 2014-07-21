@@ -4,7 +4,9 @@ Welcome to the Wisper wiki!
 
 ## Examples
 
-[[ActiveRecord]]
+[[ActiveRecord Callbacks]]
+
+[[Rails CRUD with ActiveRecord]]
 
 [[ActiveRecord::Observer]]
 
