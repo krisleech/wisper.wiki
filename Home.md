@@ -36,7 +36,7 @@ Welcome to the Wisper wiki!
 
 [From ActiveRecord to Event Sourcing](http://www.slideshare.net/emadb/wroclove-rb)
 
-[Composition of Orders](https://www.betaforce.com/blog/2014/6/13/2-inside-our-portal-composition-of-orders)
+[Composition of Orders](https://www.vnucleus.com/blog/2014/6/13/2-inside-our-portal-composition-of-orders)
 
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
 
