@@ -30,6 +30,8 @@ Welcome to the Wisper wiki!
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
 
+[Domain Driven Rails](https://speakerdeck.com/skwp/domain-driven-rails)
+
 [Observing record changes across multiple Rails engines with Wisper](https://coderwall.com/p/_mmfbq)
 
 [Ruby OOP Events and the tell dont ask principle](http://blog.jasonharrelson.com/blog/2014/03/04/ruby-oop-events-and-the-tell-dont-ask-principle/)
