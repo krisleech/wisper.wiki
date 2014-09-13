@@ -52,7 +52,7 @@ Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
 
 ## How To
 
-[[Create broadcasters]]
+[[Write broadcasters]]
 
 ## Questions and Issues
 
