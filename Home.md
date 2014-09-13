@@ -50,6 +50,10 @@ Welcome to the Wisper wiki!
 
 Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
 
+## How To
+
+[[Create broadcasters]]
+
 ## Questions and Issues
 
 Need to ask a question? Please ask on StackOverflow tagging the question with [wisper](http://stackoverflow.com/questions/tagged/wisper).
