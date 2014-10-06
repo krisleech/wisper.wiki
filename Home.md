@@ -52,8 +52,8 @@ Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
 
 ## How To
 
-[[Write broadcasters]]
-[[Broadcast events asynchronously]]
+* [[Write broadcasters]]
+* [[Broadcast events asynchronously]]
 
 ## Questions and Issues
 
