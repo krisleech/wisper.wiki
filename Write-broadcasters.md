@@ -1,10 +1,8 @@
 # Writing a broadcaster adapter
 
-THIS IS A WORK IN PROGRESS AND APPLIES TO MASTER BRANCH ONLY.
-
 When an event is broadcast to a listener it is done so via an adapter which can choose how to broadcast that event. The default broadcaster simply does `listener.public_send(event_name, *args)`.
 
-Broadcasters currently exist for [Celluloid](https://github.com/krisleech/wisper-celluloid).
+Example broadcaster gems include [Wisper::Celluloid](https://github.com/krisleech/wisper-celluloid) and [Wisper::Sidekiq](https://github.com/krisleech/wisper-sidekiq)
 
 - First create a new gem:
 
@@ -25,3 +23,5 @@ end
 ```
 
 That's it.
+
+You might also want to have the broadcaster self register itself with `Wisper.configuration`, see existing broadcasters for an example.
