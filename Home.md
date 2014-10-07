@@ -53,6 +53,7 @@ Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
 ## How To
 
 * [[Broadcast events asynchronously]]
+* [[Log events]]
 * [[Write custom broadcasters]]
 
 ## Questions and Issues
