@@ -1,6 +1,4 @@
-THIS GUIDE IS A WORK IN PROGRESS
-
-Wisper currently has support for Sidekiq and Celluloid.
+Wisper currently has support for Sidekiq, Celluloid and ActiveJob.
 
 The process for each is similar, here Sidekiq is used as an example:
 
@@ -24,16 +22,16 @@ Note that when publishing async that the listener must be a class. This is a lim
 publish(:user_created, user.id)
 ```
 
-The arguments broadcast must be simple seralizable objects such as string and integer.
+The arguments broadcast must be simple seralizable objects such as string and integer. Except in the case of ActiveJob and ActiveRecord models thanks to GlobalID.
 
-# Troubleshooting
+# Troubleshooting and Tips
 
 If you have problems first check that the background queue is set up correctly, can you create a job on the queue without using wisper?
 
-Are exceptions occuring in the job, try setting `async: false` and re-running the code.
+Are exceptions occuring in the job? Try setting `async: false` and re-running the code.
 
-Are you expecting async to work in your tests, some queues will use sync in test environments.
+Are you expecting async to work in your tests some queues may run jobs synchronously in test environments.
 
 Ensure your jobs are [Idempotent](http://www.sitepoint.com/dont-get-activejob/).
 
-If you are still having problems please create a question on StackOverflow.
+If you are still having problems please ask a question on StackOverflow.
