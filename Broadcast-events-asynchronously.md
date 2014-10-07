@@ -2,7 +2,7 @@ Wisper currently has support for Sidekiq, Celluloid and ActiveJob.
 
 The process for each is similar, here Sidekiq is used as an example:
 
-# Gemfile
+## Gemfile
 
 ```ruby
 gem 'wisper-sidekiq'
