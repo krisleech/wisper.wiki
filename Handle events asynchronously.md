@@ -1,11 +1,12 @@
 Wisper currently has adapters for [Sidekiq](https://github.com/krisleech/wisper-sidekiq), [Celluloid](https://github.com/krisleech/wisper-celluloid) and [ActiveJob](https://github.com/krisleech/wisper-activejob).
 
-The process for each is similar, here Sidekiq is used as an example:
-
 ## Gemfile
 
 ```ruby
+# choose one...
 gem 'wisper-sidekiq'
+gem 'wisper-celluloid'
+gem 'wisper-activejob'
 ```
 
 ## Subscribing
