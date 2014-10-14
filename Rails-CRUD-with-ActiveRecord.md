@@ -53,8 +53,8 @@ class BidsController < ApplicationController
   def update
     @bid = Bid.find(params[:id])
     @bid.subscribe(BidListener.new)
-    @bid.on(:bid_create_successful) { redirect_to bid_path }
-    @bid.on(:bid_create_failed)     { render :action => :edit }
+    @bid.on(:bid_update_successful) { redirect_to bid_path }
+    @bid.on(:bid_update_failed)     { render :action => :edit }
     @bid.commit(params[:bid])
   end
 end
