@@ -1,5 +1,7 @@
 This shows a typical Rails CRUD controller.
 
+NEW: You might also like [Wisper-ActiveRecord](https://github.com/krisleech/wisper-activerecord)
+
 The model, `models/bid.rb`:
 
 ```ruby
@@ -10,12 +12,13 @@ class Bid < ActiveRecord::Base
 
   def commit(_attrs = nil)
     assign_attributes(_attrs) if _attrs.present?
-    if valid?
-      save!
+    result = save
+    if result
       broadcast(:bid_create_successful, self)
     else
       broadcast(:bid_create_failed, self)
     end
+    result
   end
 end
 ```
@@ -66,12 +69,13 @@ It is most likely that you might want to mix the `commit` method in to all Activ
 module Wisper::Commit
   def commit(_attrs = nil)
     assign_attributes(_attrs) if _attrs.present?
-    if valid?
-      save!
+    result = save
+    if result
       broadcast("#{self.class.model_name.parameterize}_create_successful", self)
     else
       broadcast("#{self.class.model_name.parameterize}_create_failed", self)
     end
+    result
   end
 end
 
