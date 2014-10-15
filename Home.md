@@ -49,6 +49,7 @@ Welcome to the Wisper wiki!
 ## Extensions
 
 Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
+Visualizations: https://github.com/krisleech/wisper-visualize
 
 ## How To
 
