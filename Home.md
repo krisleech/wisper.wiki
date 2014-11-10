@@ -55,7 +55,7 @@ Visualizations: https://github.com/krisleech/wisper-visualize
 
 * [[Handle events asynchronously]]
 * [[Log events]]
-* [[Publish to private methods]]
+* [[Handle events with private or protected methods]]
 * [[Write custom broadcasters]]
 
 ## Questions and Issues
