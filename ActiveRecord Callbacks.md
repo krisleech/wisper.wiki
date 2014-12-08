@@ -27,7 +27,6 @@ end
 class BidsController < ApplicationController
   def create
     @bid = Bid.new(bid_params)
-    @bid.subscribe(BidListener.new)
     @bid.on(:bid_creation_successful) { |bid| redirect_to bids_path }
     @bid.on(:bid_creation_failed)     { |bid| render action: 'new'  }
     @bid.save
