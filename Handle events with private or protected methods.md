@@ -5,7 +5,7 @@ To allow protected and private methods to handle events a small hack is needed.
 ```ruby
 class ExposePrivateMethods
   def initialize(target)
-    @target
+    @target = target
   end
 
   def method_missing(method, *args, &block)
