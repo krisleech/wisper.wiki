@@ -30,6 +30,8 @@ Welcome to the Wisper wiki!
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
 
+[The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
+
 [Domain Driven Rails](https://speakerdeck.com/skwp/domain-driven-rails)
 
 [Observing record changes across multiple Rails engines with Wisper](https://coderwall.com/p/_mmfbq)
