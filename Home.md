@@ -44,8 +44,6 @@ Welcome to the Wisper wiki!
 
 [ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
 
-[Wisper Presentation](http://shelr.tv/records/52ab87a59660805c35000065)
-
 ## Extensions
 
 Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
