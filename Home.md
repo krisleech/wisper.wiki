@@ -54,7 +54,7 @@ Visualizations: https://github.com/krisleech/wisper-visualize
 
 ## How To
 
-* [[Upgrade to ~> 2.0]]
+* [[Upgrade to 2.0]]
 * [[Handle events asynchronously]]
 * [[Log events]]
 * [[Handle events with private or protected methods]]
