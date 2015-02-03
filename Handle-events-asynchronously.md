@@ -15,7 +15,7 @@ gem 'wisper-activejob'
 publisher.subscribe(MyListener, async: true)
 ```
 
-This is the [same as usual](https://github.com/krisleech/wisper#subscribing) except we set `sync: true`.
+This is the [same as usual](https://github.com/krisleech/wisper#subscribing) except we set `async: true`.
 
 When handling events asynchronously using Sidekiq the listener should be a class. This is a limitation of the background queues in general since they need to serialize the listener and instantiate it later in a new process/thread. An object has internal state which is difficult to serialize.
 
