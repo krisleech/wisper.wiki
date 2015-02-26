@@ -1,6 +1,6 @@
 When an event is broadcast to a listener it is done so via an adapter which can choose how to broadcast that event. The default broadcaster simply does `listener.public_send(event_name, *args)`.
 
-Example broadcaster gems include [Wisper::Celluloid](https://github.com/krisleech/wisper-celluloid) and [Wisper::Sidekiq](https://github.com/krisleech/wisper-sidekiq)
+Example broadcaster gems include [LoggerBroadcaster](https://github.com/krisleech/wisper/blob/master/lib/wisper/broadcasters/logger_broadcaster.rb),  [Wisper::Celluloid](https://github.com/krisleech/wisper-celluloid) and [Wisper::Sidekiq](https://github.com/krisleech/wisper-sidekiq)
 
 - First create a new gem:
 
