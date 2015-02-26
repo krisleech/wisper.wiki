@@ -22,4 +22,14 @@ end
 
 That's it.
 
+You can then use your broadcaster as such:
+
+```ruby
+Wisper.configure do |config|
+  config.broadcaster(:thingy, Thingy::ThingyBroadcaster.new)
+end
+
+Wisper.subscribe(MyListener.new, broadcaster: :thingy)
+```
+
 You might also want to have the broadcaster self register itself with `Wisper.configuration`, see existing broadcasters for an example.
