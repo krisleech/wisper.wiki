@@ -32,6 +32,8 @@ Welcome to the Wisper wiki!
 
 [The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
 
+[Decrease Coupling and Increase Cohesion with Publisher-Subscriber](http://www.enotagain.com//essays/how-to-separate-concerns-with-publisher-subscriber.html)
+
 [Domain Driven Rails](https://speakerdeck.com/skwp/domain-driven-rails)
 
 [Observing record changes across multiple Rails engines with Wisper](https://coderwall.com/p/_mmfbq)
