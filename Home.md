@@ -34,6 +34,8 @@ Welcome to the Wisper wiki!
 
 [Decrease Coupling and Increase Cohesion with Publisher-Subscriber](http://www.enotagain.com//essays/how-to-separate-concerns-with-publisher-subscriber.html)
 
+[Report Business Analytics in Three Simple Steps](http://www.enotagain.com/essays/report-business-analytics-in-three-simple-steps.html)
+
 [Domain Driven Rails](https://speakerdeck.com/skwp/domain-driven-rails)
 
 [Observing record changes across multiple Rails engines with Wisper](https://coderwall.com/p/_mmfbq)
