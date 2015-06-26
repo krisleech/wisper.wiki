@@ -30,6 +30,8 @@ Welcome to the Wisper wiki!
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
 
+[Decouple ActiveRecord callbacks with some Pub/Sub](https://niallburkley.com/blog/ruby-publish-subscribe/)
+
 [The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
 
 [Decrease Coupling and Increase Cohesion with Publisher-Subscriber](http://www.enotagain.com//essays/how-to-separate-concerns-with-publisher-subscriber.html)
