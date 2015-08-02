@@ -56,9 +56,15 @@ Welcome to the Wisper wiki!
 
 ## Extensions
 
-Wisper for ActiveRecord: https://github.com/krisleech/wisper-activerecord
-
-Visualizations: https://github.com/krisleech/wisper-visualize
+* [ActiveRecord](https://github.com/krisleech/wisper-activerecord)
+* [Sequel](https://github.com/munshkr/wisper-sequel)
+* [Mongoid](https://github.com/blackxored/wisper-mongoid)
+* [MiniTest](https://github.com/digitalcuisine/wisper-minitest)
+* [Visualize](https://github.com/krisleech/wisper-visualize)
+* [Sidekiq](https://github.com/krisleech/wisper-sidekiq)
+* [ActiveJob](https://github.com/krisleech/wisper-activejob)
+* [Celluloid](https://github.com/krisleech/wisper-celluloid)
+* [MessageBus](https://github.com/krisleech/wisper-message_bus)
 
 ## How To
 
