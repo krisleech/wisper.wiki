@@ -50,6 +50,8 @@ Welcome to the Wisper wiki!
 
 [Composition of Orders](https://www.vnucleus.com/blog/2014/6/13/2-inside-our-portal-composition-of-orders)
 
+[Planning ahead: taking a prototype to production](https://medium.com/gotoassist-product-blog/planning-ahead-taking-a-prototype-to-production-adcb247d5d43)
+
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
 
 [ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
