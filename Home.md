@@ -76,6 +76,7 @@ Welcome to the Wisper wiki!
 * [[Handle events with private or protected methods]]
 * [[Write custom broadcasters]]
 * [Rails - Reload global listeners on every request](https://stackoverflow.com/questions/28346609/reload-wisper-listeners-automatically-at-every-request/28362286#28362286)
+* [Rails - A copy of XXX has been removed from the module tree but is still active!](https://stackoverflow.com/questions/28346609/reload-wisper-listeners-automatically-at-every-request/28362286#28362286)
 
 ## Questions and Issues
 
