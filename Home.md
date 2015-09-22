@@ -59,6 +59,7 @@ Welcome to the Wisper wiki!
 ## Extensions
 
 * [ActiveRecord](https://github.com/krisleech/wisper-activerecord)
+* [ActiveRecord](https://github.com/betterup/wisper-activerecord-publisher) (alt)
 * [Sequel](https://github.com/munshkr/wisper-sequel)
 * [Mongoid](https://github.com/blackxored/wisper-mongoid)
 * [MiniTest](https://github.com/digitalcuisine/wisper-minitest)
