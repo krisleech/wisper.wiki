@@ -92,6 +92,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 * [Routemaster::Drain](https://github.com/HouseTrip/routemaster-drain)
 * [Transflow](https://github.com/solnic/transflow)
 * [Jouba](https://github.com/gregory/jouba)
+* [Hexx](https://github.com/hexx-rb/hexx
 
 ## Misc
 
