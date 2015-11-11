@@ -34,6 +34,8 @@ Welcome to the Wisper wiki!
 
 [The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
 
+[Notifications (and how we dealt with technical debt)](http://blog.landing.jobs/new-notifications-system/)
+
 [Decrease Coupling and Increase Cohesion with Publisher-Subscriber](http://www.enotagain.com//essays/how-to-separate-concerns-with-publisher-subscriber.html)
 
 [Interaction/Service classes with Wisper event broadcasting inside Rails](https://gist.github.com/dbalatero/d3e0ead69724aaaa1cb4)
