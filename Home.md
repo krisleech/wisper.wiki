@@ -28,11 +28,13 @@ Welcome to the Wisper wiki!
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
 
-[Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
+[The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
+
+[Wisper plus Pub-Sub](https://vaidehijoshi.github.io/blog/2015/12/08/breaking-the-news-wisper-plus-pub-sub/)
 
 [Decouple ActiveRecord callbacks with some Pub/Sub](https://niallburkley.com/blog/ruby-publish-subscribe/)
 
-[The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
+[Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
 
 [Notifications (and how we dealt with technical debt)](http://blog.landing.jobs/new-notifications-system/)
 
