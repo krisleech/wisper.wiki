@@ -90,6 +90,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 ## Libraries using Wisper
 
 * [ROM](https://github.com/rom-rb/rom-support)
+* [Dry::Transaction](http://dry-rb.org/gems/dry-transaction/)
 * [Routemaster::Client](https://github.com/HouseTrip/routemaster-client)
 * [Routemaster::Drain](https://github.com/HouseTrip/routemaster-drain)
 * [Transflow](https://github.com/solnic/transflow)
