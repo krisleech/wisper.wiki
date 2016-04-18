@@ -94,6 +94,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 * [Routemaster::Client](https://github.com/HouseTrip/routemaster-client)
 * [Routemaster::Drain](https://github.com/HouseTrip/routemaster-drain)
 * [Transflow](https://github.com/solnic/transflow)
+* [Weblinc](http://weblinc.com)
 * [Jouba](https://github.com/gregory/jouba)
 * [Hexx](https://github.com/hexx-rb/hexx)
 
