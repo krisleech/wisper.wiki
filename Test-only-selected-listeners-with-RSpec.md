@@ -56,7 +56,7 @@ EXAMPLE
       describe '.order_after_save' do
         # thanks to that create(:order) will not trigger listener callback method
         before { Wisper.subscribe(listener) }
-        before { Wisper.unsubscribe(listener) } # not available event in 2.0.0rc1 (use master branch head?)
+        before { Wisper.unsubscribe(listener) } # not available even in 2.0.0rc1 (use master branch head?)
     
         it 'should send email' do
           expect(order.save).to eq(true)
