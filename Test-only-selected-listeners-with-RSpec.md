@@ -51,13 +51,18 @@ EXAMPLE
     describe MailerOrderObserver, type: :model do
       # ! prevents lazy loading
       let! (:order) { create(:order) }
+      let (:listener) { MailerOrderObserver.new }
 
       describe '.order_after_save' do
-        before do
-          Wisper.subscribe(MailerOrderObserver.new)
-        end
+        # thanks to that create(:order) will not trigger listener callback method
+        before { Wisper.subscribe(listener) }
+        before { Wisper.unsubscribe(listener) } # not available event in 2.0.0rc1 (use master branch head?)
     
         it 'should send email' do
+          expect(order.save).to eq(true)
+        end
+
+        it 'should send email another test' do
           expect(order.save).to eq(true)
         end
       end
