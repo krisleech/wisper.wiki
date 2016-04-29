@@ -38,8 +38,11 @@ EXAMPLE
     
       config.before(:suite) do
         # unsubscribe observer before tests
-        Rails.application.config.to_prepare do
-          Wisper.unsubscribe(MailerOrderObserver.new)
+        to_remove = Wisper::GlobalListeners.listeners.select do |l|
+          l.instance_of?(MailerOrderObserver) # get listeners of selected class
+        end
+        to_remove.each do |remove|
+          Wisper::GlobalListeners.unsubscribe(remove)
         end
       end
     end
