@@ -4,12 +4,12 @@ When using [Grape](https://github.com/intridea/grape) you need to explicitly use
 post do
   rate_topic = RateTopic.new
 
-  service.on(:success) do |rating|
+  rate_topic.on(:success) do |rating|
     status(200)
     body { message: "Woo hoo!" }
   end
 
-  service.on(:failure) do |errors|
+  rate_topic.on(:failure) do |errors|
    render_api_error!(errors, 400)
   end
 
