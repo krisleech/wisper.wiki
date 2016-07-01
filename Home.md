@@ -54,6 +54,8 @@ Welcome to the Wisper wiki!
 
 [Planning ahead: taking a prototype to production](https://medium.com/gotoassist-product-blog/planning-ahead-taking-a-prototype-to-production-adcb247d5d43)
 
+[Building a News Feed Backend for iOS](https://tisunov.github.io/2015/10/26/building-news-feed-for-ios-app-with-rails-backend.html)
+
 [Whisper Ruby](http://shcatula.wordpress.com/2013/06/02/whisper-ruby/)
 
 [ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
