@@ -99,6 +99,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 * [Weblinc](http://weblinc.com)
 * [Jouba](https://github.com/gregory/jouba)
 * [Hexx](https://github.com/hexx-rb/hexx)
+* [Rectify](https://github.com/andypike/rectify)
 
 ## Misc
 
