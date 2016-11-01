@@ -102,6 +102,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 * [Jouba](https://github.com/gregory/jouba)
 * [Hexx](https://github.com/hexx-rb/hexx)
 * [Rectify](https://github.com/andypike/rectify)
+* [WisperInteractor](https://github.com/activefx/wisper_interactor)
 
 ## Misc
 
