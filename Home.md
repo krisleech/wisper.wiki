@@ -36,7 +36,7 @@ Welcome to the Wisper wiki!
 
 [Decouple ActiveRecord callbacks with some Pub/Sub](https://niallburkley.com/blog/ruby-publish-subscribe/)
 
-[Getting Hexagonal with Wisper, a listener Framework for Rails](http://devblog.reverb.com/post/57704562313/getting-hexagonal-with-wisper-a-listener-framework-for)
+[Getting Hexagonal with Wisper, a listener Framework for Rails](https://product.reverb.com/getting-hexagonal-with-wisper-a-listener-framework-for-ruby-84d137bfdc27#.i8qscdbk5)
 
 [Notifications (and how we dealt with technical debt)](http://blog.landing.jobs/new-notifications-system/)
 
