@@ -1,4 +1,4 @@
-This shows how to mimick the behaviour of `ActiveRecord::Observer` callbacks. The observer is a simple PORO.
+This shows how to mimick the behaviour of `ActiveRecord::Observer` callbacks. The observer is a simple PORO (Plain Old Ruby Object).
 
 The observer, `models/bid_observer.rb`:
 
