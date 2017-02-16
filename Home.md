@@ -104,6 +104,8 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 * [Rectify](https://github.com/andypike/rectify)
 * [WisperInteractor](https://github.com/activefx/wisper_interactor)
 
+* and [more](https://rubygems.org/gems/wisper/reverse_dependencies).
+
 ## Misc
 
 Wisper ~> 1.0 will only work with 1.9 +, but there is a [1.8.7 compatible version](https://github.com/aspgems/wisper) if you are in the process of migrating.
