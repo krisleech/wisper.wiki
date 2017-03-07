@@ -24,6 +24,7 @@ Welcome to the Wisper wiki!
 
 [DDD with RubyOnRails](https://skillsmatter.com/skillscasts/4082-paul-rayner#video) By Paul Rayner
 
+
 ## Articles
 
 [Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
@@ -35,6 +36,8 @@ Welcome to the Wisper wiki!
 [Wisper plus Pub-Sub](https://vaidehijoshi.github.io/blog/2015/12/08/breaking-the-news-wisper-plus-pub-sub/)
 
 [Decouple ActiveRecord callbacks with some Pub/Sub](https://niallburkley.com/blog/ruby-publish-subscribe/)
+
+[Replacing ActiveRecord callbacks with PubSub](https://speakerdeck.com/niallburkley/replacing-activerecord-callbacks-with-pub-sub)
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](https://product.reverb.com/getting-hexagonal-with-wisper-a-listener-framework-for-ruby-84d137bfdc27#.i8qscdbk5)
 
