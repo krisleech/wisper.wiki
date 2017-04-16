@@ -1,4 +1,4 @@
-It's convenient to use **Global Listeners** like described in the README. Just define theme in some initializer e.g. `engine_name/config/initializers/wisper.rb`.
+It's convenient to use **Global Listeners** like described in the README. Just define them in some initializer e.g. `engine_name/config/initializers/wisper.rb`.
 Inside this file you can subscribe all required observers e.g.
 
 ```
