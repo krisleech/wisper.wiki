@@ -102,8 +102,8 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 
 * [ROM](https://github.com/rom-rb/rom-support)
 * [Dry::Transaction](http://dry-rb.org/gems/dry-transaction/)
-* [Routemaster::Client](https://github.com/HouseTrip/routemaster-client)
-* [Routemaster::Drain](https://github.com/HouseTrip/routemaster-drain)
+* [Routemaster::Client](https://github.com/deliveroo/routemaster-client)
+* [Routemaster::Drain](https://github.com/deliveroo/routemaster-drain)
 * [Transflow](https://github.com/solnic/transflow)
 * [Weblinc](http://weblinc.com)
 * [Jouba](https://github.com/gregory/jouba)
