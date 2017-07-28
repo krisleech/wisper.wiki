@@ -31,11 +31,15 @@ Welcome to the Wisper wiki!
 
 [The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
 
+[Evented Rails: Decoupling complex domains in Rails with Domain Events](https://blog.carbonfive.com/2017/07/18/evented-rails-decoupling-complex-domains-in-rails-with-domain-events/)
+
 [Evented Rails: Decoupling domains in Rails with Wisper pub/sub events](http://www.g9labs.com/2016/06/23/rails-pub-slash-sub-with-wisper-and-sidekiq/)
 
 [Wisper plus Pub-Sub](https://vaidehijoshi.github.io/blog/2015/12/08/breaking-the-news-wisper-plus-pub-sub/)
 
 [Decouple ActiveRecord callbacks with some Pub/Sub](https://niallburkley.com/blog/ruby-publish-subscribe/)
+
+[Decoupling from Rails - Repository and UseCase](http://rubyblog.pro/2017/03/decoupling-from-rails-repository-and-use-case)
 
 [Replacing ActiveRecord callbacks with PubSub](https://speakerdeck.com/niallburkley/replacing-activerecord-callbacks-with-pub-sub)
 
