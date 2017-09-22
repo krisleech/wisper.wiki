@@ -69,6 +69,8 @@ Welcome to the Wisper wiki!
 
 [ActiveRecord::Callbacks](http://www.slideshare.net/alovak/presentation-28598708)
 
+[What service objects are not](https://blog.lelonek.me/what-service-objects-are-not-7abef8aa2f99)
+
 ## Extensions
 
 * [ActiveRecord](https://github.com/krisleech/wisper-activerecord)
