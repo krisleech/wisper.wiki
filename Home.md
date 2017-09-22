@@ -100,17 +100,19 @@ Need to ask a question? Please ask on StackOverflow tagging the question with [w
 
 Found a bug? Please report it on the [issue tracker](https://github.com/krisleech/wisper/issues?state=open).
 
-## Libraries using Wisper
+## Open Source Apps/Libraries using Wisper
 
+* [Decidim](https://decidim.org/) - a participatory democracy for cities and organizations
 * [ROM](https://github.com/rom-rb/rom-support)
 * [Dry::Transaction](http://dry-rb.org/gems/dry-transaction/)
 * [Routemaster::Client](https://github.com/deliveroo/routemaster-client)
 * [Routemaster::Drain](https://github.com/deliveroo/routemaster-drain)
+* [Dry Transaction](http://dry-rb.org/gems/dry-transaction/) - define a complex business transactions
 * [Transflow](https://github.com/solnic/transflow)
 * [Weblinc](http://weblinc.com)
 * [Jouba](https://github.com/gregory/jouba)
 * [Hexx](https://github.com/hexx-rb/hexx)
-* [Rectify](https://github.com/andypike/rectify)
+* [Rectify](https://github.com/andypike/rectify) - form, command and presenter objects for Rails
 * [WisperInteractor](https://github.com/activefx/wisper_interactor)
 
 * and [more](https://rubygems.org/gems/wisper/reverse_dependencies).
