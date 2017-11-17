@@ -45,7 +45,7 @@ Welcome to the Wisper wiki!
 
 [Getting Hexagonal with Wisper, a listener Framework for Rails](https://product.reverb.com/getting-hexagonal-with-wisper-a-listener-framework-for-ruby-84d137bfdc27#.i8qscdbk5)
 
-[Notifications (and how we dealt with technical debt)](http://blog.landing.jobs/new-notifications-system/)
+[Notifications (and how we dealt with technical debt)](https://blog.landing.jobs/notifications-and-how-we-dealt-with-technical-debt-91b7d49a8063)
 
 [Interaction/Service classes with Wisper event broadcasting inside Rails](https://gist.github.com/dbalatero/d3e0ead69724aaaa1cb4)
 
