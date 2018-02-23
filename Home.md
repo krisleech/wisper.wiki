@@ -61,6 +61,8 @@ Welcome to the Wisper wiki!
 
 [Composition of Orders](https://www.vnucleus.com/blog/2014/6/13/2-inside-our-portal-composition-of-orders)
 
+[Are service objects enough?](https://blog.ragnarson.com/2016/10/19/are-service-objects-enough.html)
+
 [Planning ahead: taking a prototype to production](https://medium.com/gotoassist-product-blog/planning-ahead-taking-a-prototype-to-production-adcb247d5d43)
 
 [Building a News Feed Backend for iOS](https://tisunov.github.io/2015/10/26/building-news-feed-for-ios-app-with-rails-backend.html)
