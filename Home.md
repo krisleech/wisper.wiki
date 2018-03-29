@@ -85,6 +85,7 @@ Welcome to the Wisper wiki!
 * [ActiveJob](https://github.com/krisleech/wisper-activejob)
 * [Celluloid](https://github.com/krisleech/wisper-celluloid)
 * [MessageBus](https://github.com/krisleech/wisper-message_bus)
+* [Que](https://github.com/joevandyk/wisper-que)
 
 ## How To
 
