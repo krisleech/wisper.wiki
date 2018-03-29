@@ -107,6 +107,7 @@ Found a bug? Please report it on the [issue tracker](https://github.com/krisleec
 
 * [Decidim](https://decidim.org/) - a participatory democracy for cities and organizations
 * [ROM](https://github.com/rom-rb/rom-support)
+* [TTY Reader](https://github.com/piotrmurach/tty-reader)
 * [Dry::Transaction](http://dry-rb.org/gems/dry-transaction/)
 * [Routemaster::Client](https://github.com/deliveroo/routemaster-client)
 * [Routemaster::Drain](https://github.com/deliveroo/routemaster-drain)
