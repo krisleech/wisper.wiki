@@ -3,7 +3,7 @@ How to prevent listener from being called in every test but make it active for s
 EXAMPLE
 
 **publisher** (app/models/order.rb)
-
+```ruby
     class Order < ActiveRecord::Base
       include Wisper::Publisher
     
@@ -12,9 +12,9 @@ EXAMPLE
       end
     
     end
-
+```
 **listener/observer** (app/observers/mailer_order_observer.rb)
-
+```ruby
     class MailerOrderObserver
     
       def order_after_save order
@@ -23,17 +23,17 @@ EXAMPLE
         # e.g. sending an email
       end
     end
-
+```
 **subscription** (config/initializers/wisper.rb)
-
+```ruby
     Rails.application.config.to_prepare do
       Wisper.clear if Rails.env.development? || Rails.env.test?
       # add observers
       Wisper.subscribe(MailerOrderObserver.new)
     end
-
+```
 **spec/spec_helper.rb**
-
+```ruby
     RSpec.configure do |config|
     
       config.before(:suite) do
@@ -46,9 +46,9 @@ EXAMPLE
         end
       end
     end
-
+```
 **test** (spec/observers/mailer_order_observer_spec.rb)
-
+```ruby
     require 'spec_helper'
     
     describe MailerOrderObserver, type: :model do
@@ -70,7 +70,7 @@ EXAMPLE
         end
       end
     end
-
+```
 This way `MailerOrderObserver` receives notifications from publisher only when `Wisper.subscribe...` is executed before the test.
 
 Note that it is convenient to use `let!` (with exclamation mark) in order to instantiate `order` before subscribing to the Wisper. This way only one publisher notification is received during test. Using `let` instead will cause two notifications: one after `create...` and one caused by `order.save`.
