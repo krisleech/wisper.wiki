@@ -33,6 +33,8 @@ Welcome to the Wisper wiki!
 
 [Evented Rails: Decoupling complex domains in Rails with Domain Events](https://blog.carbonfive.com/2017/07/18/evented-rails-decoupling-complex-domains-in-rails-with-domain-events/)
 
+[From ActiveRecord Callbacks to Publish/Subscribe Pattern and Event-driven Design](https://karolgalanciak.com/blog/2019/11/30/from-activerecord-callbacks-to-publish-slash-subscribe-pattern-and-event-driven-design/)
+
 [Evented Rails: Decoupling domains in Rails with Wisper pub/sub events](http://www.g9labs.com/2016/06/23/rails-pub-slash-sub-with-wisper-and-sidekiq/)
 
 [Wisper plus Pub-Sub](https://vaidehijoshi.github.io/blog/2015/12/08/breaking-the-news-wisper-plus-pub-sub/)
