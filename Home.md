@@ -86,6 +86,7 @@ Welcome to the Wisper wiki!
 * [Celluloid](https://github.com/krisleech/wisper-celluloid)
 * [MessageBus](https://github.com/krisleech/wisper-message_bus)
 * [Que](https://github.com/joevandyk/wisper-que)
+* [Kafka](https://github.com/bookmate/wisper_kafka)
 
 ## How To
 
