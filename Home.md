@@ -27,7 +27,7 @@ Welcome to the Wisper wiki!
 
 ## Articles
 
-[Using Wisper to Decompose Applications](http://rubysource.com/using-wisper-to-decompose-applications/)
+[Using Wisper to Decompose Applications](https://www.sitepoint.com/using-wisper-to-decompose-applications/)
 
 [The publish-subscribe pattern on Rails](http://www.toptal.com/ruby-on-rails/the-publish-subscribe-pattern-on-rails)
 
